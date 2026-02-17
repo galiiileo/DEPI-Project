@@ -11,12 +11,12 @@
 ---
 
 ## 👥 Team Members
-#### 1.Mahmoud Mostafa
-#### 2.Mahmoud Gaber
-#### 3.Mohamed Hany
-#### 4.Fady Mohamed
-#### 5.Abdelrahmn Ayman
-#### 6.Omar Harby
+#### 1. Mahmoud Mostafa
+#### 2. Mahmoud Gaber
+#### 3. Mohamed Hany
+#### 4. Fady Mohamed
+#### 5. Abdelrahmn Ayman
+#### 6. Omar Harby
 
 ---
 
